@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ECR_Tracking",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ECR_Tracking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ECR_Tracking-Debug-c186abca3f1fd7fe0a29.json",
+					"name" : "ECR_Tracking",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ECR_Tracking_otb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ECR_Tracking_otb-Debug-0e88499342e42fccab2d.json",
+					"name" : "ECR_Tracking_otb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "eldercare_pipeline::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-eldercare_pipeline-Debug-71f86cb8734bff6e2064.json",
+					"name" : "eldercare_pipeline",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/SourceCode/C2P/Project/ECR_Tracking/build",
+		"source" : "E:/SourceCode/C2P/Project/ECR_Tracking"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
